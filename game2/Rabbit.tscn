@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://balx34hytf2b7"]
+
+[ext_resource type="Texture2D" uid="uid://clnwt5hsvh70a" path="res://img/Rabbit.png" id="2_4rlg6"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hx8u4"]
+size = Vector2(57, 68)
+
+[node name="Rabbit" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(29, 6)
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+position = Vector2(-29.5, -5.999999)
+scale = Vector2(0.10449218, 0.09765625)
+texture = ExtResource("2_4rlg6")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+position = Vector2(-34.5, -1)
+shape = SubResource("RectangleShape2D_hx8u4")
