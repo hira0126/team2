@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c41fysoj1wevu"]
 
 [ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://APPLE.tscn" id="res://APPLE.tscn"]
+[ext_resource type="PackedScene" uid="uid://cslkxb1acgmo" path="res://hamu.tscn" id="res://hamu.tscn"]
 [ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://hanako.tscn" id="res://hanako.tscn"]
 [ext_resource type="PackedScene" uid="uid://bt5vi5g7hm8j8" path="res://ORANGE.tscn" id="res://ORANGE.tscn"]
 [ext_resource type="PackedScene" uid="uid://bolsvtcgscjtr" path="res://taro.tscn" id="res://taro.tscn"]
@@ -31,3 +32,7 @@ position = Vector2(401, 253)
 
 [node name="ORANGE" parent="." index="6" unique_id=2032248180 instance=ExtResource("res://ORANGE.tscn")]
 position = Vector2(575, 359)
+
+[node name="HAMU" parent="." index="7" unique_id=920570133 instance=ExtResource("res://hamu.tscn")]
+position = Vector2(-22, 213)
+scale = Vector2(0.2, 0.2)
