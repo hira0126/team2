@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://db8gl15uonxds"]
+
+[ext_resource type="Texture2D" uid="uid://bb2odxp01nook" path="res://img/kabi.png" id="2_xprw2"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cogfu"]
+size = Vector2(64, 56)
+
+[node name="kabi" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+position = Vector2(5.722046e-06, -0.4999981)
+scale = Vector2(0.10000001, 0.08625)
+texture = ExtResource("2_xprw2")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+position = Vector2(-1, -2)
+shape = SubResource("RectangleShape2D_cogfu")
