@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://clw64w4v2o3e5"]
+
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[node name="Daichi" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]

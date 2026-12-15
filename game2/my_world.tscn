@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://c41fysoj1wevu"]
 
 [ext_resource type="Script" uid="uid://cv46q4p224gm" path="res://mushi.gd" id="3_ildj8"]
-[ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://APPLE.tscn" id="res://APPLE.tscn"]
-[ext_resource type="PackedScene" uid="uid://bt0pv8m35rvi5" path="res://ball.tscn" id="res://ball.tscn"]
-[ext_resource type="PackedScene" uid="uid://cslkxb1acgmo" path="res://hamu.tscn" id="res://hamu.tscn"]
-[ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://hanako.tscn" id="res://hanako.tscn"]
-[ext_resource type="PackedScene" uid="uid://db8gl15uonxds" path="res://kabi.tscn" id="res://kabi.tscn"]
-[ext_resource type="PackedScene" uid="uid://bt5vi5g7hm8j8" path="res://ORANGE.tscn" id="res://ORANGE.tscn"]
-[ext_resource type="PackedScene" uid="uid://balx34hytf2b7" path="res://Rabbit.tscn" id="res://Rabbit.tscn"]
-[ext_resource type="PackedScene" uid="uid://bolsvtcgscjtr" path="res://taro.tscn" id="res://taro.tscn"]
-[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
+[ext_resource type="PackedScene" uid="uid://bt0pv8m35rvi5" path="res://ball.tscn" id="ball"]
+[ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://APPLE.tscn" id="apple"]
+[ext_resource type="PackedScene" uid="uid://cslkxb1acgmo" path="res://hamu.tscn" id="hamu"]
+[ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://hanako.tscn" id="hanako"]
+[ext_resource type="PackedScene" uid="uid://db8gl15uonxds" path="res://kabi.tscn" id="kabi"]
+[ext_resource type="PackedScene" uid="uid://bt5vi5g7hm8j8" path="res://ORANGE.tscn" id="orange"]
+[ext_resource type="PackedScene" uid="uid://balx34hytf2b7" path="res://Rabbit.tscn" id="rabbit"]
+[ext_resource type="PackedScene" uid="uid://bolsvtcgscjtr" path="res://taro.tscn" id="taro"]
+[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="world"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_asled"]
 load_path = "res://.godot/imported/loop.jpg-389757b683e7e60e743156fb35b4917b.ctex"
 
-[node name="MyWorld" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+[node name="MyWorld" unique_id=1137961271 instance=ExtResource("world")]
 
 [node name="Parallax2D" type="Parallax2D" parent="." index="0" unique_id=79183844]
 repeat_size = Vector2(1804, 469)
@@ -28,30 +28,35 @@ texture = SubResource("CompressedTexture2D_asled")
 [node name="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="0" unique_id=358788487]
 text = ""
 
-[node name="Mushi" parent="." index="3" unique_id=1239789849 instance=ExtResource("res://taro.tscn")]
+[node name="Mushi" parent="." index="3" unique_id=1239789849 instance=ExtResource("taro")]
 position = Vector2(210, 207)
 script = ExtResource("3_ildj8")
 speed = 100
 
-[node name="ball" parent="." index="4" unique_id=1860907332 instance=ExtResource("res://ball.tscn")]
+[node name="ball" parent="." index="4" unique_id=1860907332 instance=ExtResource("ball")]
 position = Vector2(540, 177)
 scale = Vector2(0.1, 0.1)
 
-[node name="Hanako" parent="." index="5" unique_id=1393258402 instance=ExtResource("res://hanako.tscn")]
+[node name="Hanako" parent="." index="5" unique_id=1393258402 instance=ExtResource("hanako")]
 position = Vector2(157, 334)
 
-[node name="APPLE" parent="." index="6" unique_id=2116165593 instance=ExtResource("res://APPLE.tscn")]
+[node name="APPLE" parent="." index="6" unique_id=2116165593 instance=ExtResource("apple")]
 position = Vector2(401, 253)
 
-[node name="ORANGE" parent="." index="7" unique_id=2032248180 instance=ExtResource("res://ORANGE.tscn")]
+[node name="Daichi" parent="." index="7" unique_id=2032248180 instance=ExtResource("orange")]
 position = Vector2(575, 359)
 
-[node name="Rabbit" parent="." index="8" unique_id=769465328 instance=ExtResource("res://Rabbit.tscn")]
+[node name="AnimatedSprite2D" parent="Daichi" index="0" unique_id=1640467534]
+frame_progress = 0.18531941
+
+[node name="Rabbit" parent="." index="8" unique_id=769465328 instance=ExtResource("rabbit")]
 position = Vector2(869, 227)
 
-[node name="HAMU" parent="." index="9" unique_id=920570133 instance=ExtResource("res://hamu.tscn")]
+[node name="HAMU" parent="." index="9" unique_id=920570133 instance=ExtResource("hamu")]
 position = Vector2(-22, 213)
 scale = Vector2(0.2, 0.2)
 
-[node name="kabi" parent="." index="10" unique_id=684142452 instance=ExtResource("res://kabi.tscn")]
+[node name="kabi" parent="." index="10" unique_id=684142452 instance=ExtResource("kabi")]
 position = Vector2(1008, 177)
+
+[editable path="Daichi"]

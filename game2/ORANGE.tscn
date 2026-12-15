@@ -1,15 +1,42 @@
 [gd_scene format=3 uid="uid://bt5vi5g7hm8j8"]
 
-[ext_resource type="Texture2D" uid="uid://h5cwtyhfqt34" path="res://img/ORANGE.png" id="2_37ctf"]
+[ext_resource type="Texture2D" uid="uid://bn1u7hsvug6ub" path="res://img/daichi1.png" id="2_2riy3"]
+[ext_resource type="Texture2D" uid="uid://c288mkhdhno51" path="res://img/daichi2.png" id="3_37ctf"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_1b1e8"]
-radius = 26.476404
+[sub_resource type="SpriteFrames" id="SpriteFrames_71xuw"]
+animations = [{
+"frames": [{
+"duration": 2.5,
+"texture": ExtResource("2_2riy3")
+}, {
+"duration": 2.0,
+"texture": ExtResource("3_37ctf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
-[node name="ORANGE" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+[sub_resource type="CircleShape2D" id="CircleShape2D_37ctf"]
+radius = 85.02353
 
-[node name="Sprite2D" parent="." index="0" unique_id=712688549]
-texture = ExtResource("2_37ctf")
+[node name="DAICHI" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(0, -3)
 
-[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
-shape = SubResource("CircleShape2D_1b1e8")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="0" unique_id=1640467534]
+position = Vector2(2.5331974e-06, 4.500004)
+scale = Vector2(0.082621075, 0.07747397)
+sprite_frames = SubResource("SpriteFrames_71xuw")
+autoplay = "default"
+frame_progress = 0.62174654
+
+[node name="Sprite2D" parent="." index="1" unique_id=712688549]
+position = Vector2(2, 4.499998)
+scale = Vector2(0.06125356, 0.05013021)
+
+[node name="CollisionShape2D" parent="." index="2" unique_id=881902376]
+shape = SubResource("CircleShape2D_37ctf")
+
+[node name="VisibleOnScreenEnabler2D" parent="." index="3" unique_id=1459474429]
+rect = Rect2(-59, -56, 120, 120)
