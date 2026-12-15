@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctusbi112u3im"
-path="res://.godot/imported/mushi.jpg-51485ebb19e554c66b8eeff040faa66f.ctex"
+uid="uid://cwr4aat357lhk"
+path="res://.godot/imported/ball.png-2583a0284b40427749c53cd1463bfcb1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://img/mushi.jpg"
-dest_files=["res://.godot/imported/mushi.jpg-51485ebb19e554c66b8eeff040faa66f.ctex"]
+source_file="res://img/ball.png"
+dest_files=["res://.godot/imported/ball.png-2583a0284b40427749c53cd1463bfcb1.ctex"]
 
 [params]
 

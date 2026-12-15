@@ -17,10 +17,10 @@ autoscroll = Vector2(-30, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" index="0" unique_id=2011058937]
 texture_filter = 1
-position = Vector2(337, 213)
+position = Vector2(358, 202)
 texture = SubResource("CompressedTexture2D_asled")
 
-[node name="TARO" parent="." index="3" unique_id=1239789849 instance=ExtResource("res://taro.tscn")]
+[node name="Mushi" parent="." index="3" unique_id=1239789849 instance=ExtResource("res://taro.tscn")]
 position = Vector2(210, 207)
 
 [node name="Hanako" parent="." index="4" unique_id=1393258402 instance=ExtResource("res://hanako.tscn")]

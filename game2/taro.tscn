@@ -1,18 +1,19 @@
 [gd_scene format=3 uid="uid://bolsvtcgscjtr"]
 
 [ext_resource type="Script" uid="uid://c7l85w4xjhq06" path="res://taro.gd" id="2_13paa"]
-[ext_resource type="Texture2D" uid="uid://8h5l1d6kxh4j" path="res://img/TARO.png" id="3_h3h2u"]
+[ext_resource type="Texture2D" uid="uid://tb21e7wdygl" path="res://img/mushi_toka (1).png" id="3_a0jkj"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ldglr"]
-radius = 20.0
-height = 50.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h3h2u"]
+size = Vector2(66, 61)
 
-[node name="TARO" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+[node name="Mushi" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
 script = ExtResource("2_13paa")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
-texture = ExtResource("3_h3h2u")
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("3_a0jkj")
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
-shape = SubResource("CapsuleShape2D_ldglr")
+position = Vector2(1, -1.5)
+shape = SubResource("RectangleShape2D_h3h2u")
