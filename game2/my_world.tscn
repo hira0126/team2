@@ -1,7 +1,14 @@
 [gd_scene format=3 uid="uid://c41fysoj1wevu"]
 
+<<<<<<< HEAD
 [ext_resource type="Script" uid="uid://cv46q4p224gm" path="res://mushi.gd" id="3_ildj8"]
 [ext_resource type="PackedScene" uid="uid://bt0pv8m35rvi5" path="res://ball.tscn" id="res://ball.tscn"]
+=======
+[ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://APPLE.tscn" id="res://APPLE.tscn"]
+[ext_resource type="PackedScene" uid="uid://cslkxb1acgmo" path="res://hamu.tscn" id="res://hamu.tscn"]
+[ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://hanako.tscn" id="res://hanako.tscn"]
+[ext_resource type="PackedScene" uid="uid://bt5vi5g7hm8j8" path="res://ORANGE.tscn" id="res://ORANGE.tscn"]
+>>>>>>> 0a9c0d054d81cae6f326082f899d037b34bd00db
 [ext_resource type="PackedScene" uid="uid://bolsvtcgscjtr" path="res://taro.tscn" id="res://taro.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
@@ -27,6 +34,21 @@ position = Vector2(210, 207)
 script = ExtResource("3_ildj8")
 speed = 100
 
+<<<<<<< HEAD
 [node name="ball" parent="." index="4" unique_id=1860907332 instance=ExtResource("res://ball.tscn")]
 position = Vector2(540, 177)
 scale = Vector2(0.1, 0.1)
+=======
+[node name="Hanako" parent="." index="4" unique_id=1393258402 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(157, 334)
+
+[node name="APPLE" parent="." index="5" unique_id=2116165593 instance=ExtResource("res://APPLE.tscn")]
+position = Vector2(401, 253)
+
+[node name="ORANGE" parent="." index="6" unique_id=2032248180 instance=ExtResource("res://ORANGE.tscn")]
+position = Vector2(575, 359)
+
+[node name="HAMU" parent="." index="7" unique_id=920570133 instance=ExtResource("res://hamu.tscn")]
+position = Vector2(-22, 213)
+scale = Vector2(0.2, 0.2)
+>>>>>>> 0a9c0d054d81cae6f326082f899d037b34bd00db
