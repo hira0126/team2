@@ -29,5 +29,10 @@ position = Vector2(157, 334)
 [node name="APPLE" parent="." index="5" unique_id=2116165593 instance=ExtResource("res://APPLE.tscn")]
 position = Vector2(401, 253)
 
-[node name="ORANGE" parent="." index="6" unique_id=2032248180 instance=ExtResource("res://ORANGE.tscn")]
+[node name="Daichi" parent="." index="6" unique_id=2032248180 instance=ExtResource("res://ORANGE.tscn")]
 position = Vector2(575, 359)
+
+[node name="AnimatedSprite2D" parent="Daichi" index="0" unique_id=1640467534]
+frame_progress = 0.18531941
+
+[editable path="Daichi"]
